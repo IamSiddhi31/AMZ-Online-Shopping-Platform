@@ -1,0 +1,367 @@
+2026-12-03 17:25:16,660 : com.tka.Amz437Application : INFO --> Starting Amz437Application using Java 22.0.2 with PID 20724 (C:\Users\siddhi\eclipse-workspace\SpringBootWorkspace\AMZ_437\target\classes started by siddhi in C:\Users\siddhi\eclipse-workspace\SpringBootWorkspace\AMZ_437) : logStarting : 
+ 2026-12-03 17:25:16,696 : com.tka.Amz437Application : DEBUG --> Running with Spring Boot v4.2.0, Spring v7.1.0 : logStarting : 
+ 2026-12-03 17:25:16,699 : com.tka.Amz437Application : INFO --> No active profile set, falling back to 1 default profile: "default" : logStartupProfileInfo : 
+ 2026-12-03 17:25:16,951 : org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor : INFO --> Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable : log : 
+ 2026-12-03 17:25:16,952 : org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor : INFO --> For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG' : log : 
+ 2026-12-03 17:25:19,300 : org.springframework.data.repository.config.RepositoryConfigurationDelegate : INFO --> Bootstrapping Spring Data JPA repositories in DEFAULT mode. : registerRepositoriesIn : 
+ 2026-12-03 17:25:19,513 : org.springframework.data.repository.config.RepositoryConfigurationDelegate : INFO --> Finished Spring Data repository scanning in 171 ms. Found 6 JPA repository interfaces. : registerRepositoriesIn : 
+ 2026-12-03 17:25:22,200 : org.springframework.boot.tomcat.TomcatWebServer : INFO --> Tomcat initialized with port 8080 (http) : initialize : 
+ 2026-12-03 17:25:22,261 : org.apache.catalina.core.StandardService : INFO --> Starting service [Tomcat] : log : 
+ 2026-12-03 17:25:22,263 : org.apache.catalina.core.StandardEngine : INFO --> Starting Servlet engine: [Apache Tomcat/11.0.27] : log : 
+ 2026-12-03 17:25:22,973 : org.apache.jasper.servlet.TldScanner : INFO --> At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time. : log : 
+ 2026-12-03 17:25:23,013 : org.springframework.boot.web.context.servlet.WebApplicationContextInitializer : INFO --> Root WebApplicationContext: initialization completed in 6057 ms : prepareWebApplicationContext : 
+ 2026-12-03 17:25:23,839 : org.hibernate.orm.jpa : INFO --> HHH008540: Processing PersistenceUnitInfo [name: default] : logPersistenceUnitInformation : 
+ 2026-12-03 17:25:24,081 : org.hibernate.orm.core : INFO --> HHH000001: Hibernate ORM core version 7.4.15.Final : logVersion : 
+ 2026-12-03 17:25:25,536 : org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo : INFO --> No LoadTimeWeaver setup: ignoring JPA class transformer : addTransformer : 
+ 2026-12-03 17:25:25,632 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-1 - Starting... : getConnection : 
+ 2026-12-03 17:25:26,638 : com.zaxxer.hikari.pool.HikariPool : INFO --> HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4bba45c7 : checkFailFast : 
+ 2026-12-03 17:25:26,645 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-1 - Start completed. : getConnection : 
+ 2026-12-03 17:25:27,052 : org.hibernate.orm.connections.pooling : INFO --> HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3307/amz_437?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.41
+	Default catalog/schema: amz_437/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown : logConnectionInfo : 
+ 2026-12-03 17:25:29,705 : org.hibernate.orm.core : INFO --> HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration) : initiateService : 
+ 2026-12-03 17:25:29,884 : org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean : INFO --> Initialized JPA EntityManagerFactory for persistence unit 'default' : buildNativeEntityManagerFactory : 
+ 2026-12-03 17:25:30,630 : org.springframework.data.jpa.repository.query.QueryEnhancerFactories : INFO --> Hibernate is in classpath; If applicable, HQL parser will be used. : <clinit> : 
+ 2026-12-03 17:25:32,342 : org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration : WARN --> spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning : openEntityManagerInViewInterceptor : 
+ 2026-12-03 17:25:32,458 : org.springframework.boot.webmvc.autoconfigure.WelcomePageHandlerMapping : INFO --> Adding welcome page template: index : <init> : 
+ 2026-12-03 17:25:34,166 : org.springframework.boot.tomcat.TomcatWebServer : INFO --> Tomcat started on port 8080 (http) with context path '/' : start : 
+ 2026-12-03 17:25:34,185 : com.tka.Amz437Application : INFO --> Started Amz437Application in 18.831 seconds (process running for 19.519) : logStarted : 
+ 2026-12-03 17:25:42,408 : org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] : INFO --> Initializing Spring DispatcherServlet 'dispatcherServlet' : log : 
+ 2026-12-03 17:25:42,412 : org.springframework.web.servlet.DispatcherServlet : INFO --> Initializing Servlet 'dispatcherServlet' : initServletBean : 
+ 2026-12-03 17:25:42,424 : org.springframework.web.servlet.DispatcherServlet : INFO --> Completed initialization in 8 ms : initServletBean : 
+ 2026-12-03 17:26:31,015 : com.tka.service.ProductService : INFO --> Searching products : searchProducts : 
+ 2026-12-03 17:40:40,557 : com.zaxxer.hikari.pool.HikariPool : WARN --> HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m39s565ms907µs100ns). : run : 
+ 2026-12-03 18:02:39,206 : com.zaxxer.hikari.pool.HikariPool : WARN --> HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=18m58s597ms768µs200ns). : run : 
+ 2026-12-03 18:02:45,654 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener : INFO --> Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification) : onApplicationEvent : 
+ 2026-12-03 18:02:45,675 : org.springframework.boot.tomcat.GracefulShutdown : INFO --> Commencing graceful shutdown. Waiting for active requests to complete : shutDownGracefully : 
+ 2026-12-03 18:02:45,698 : org.springframework.boot.tomcat.GracefulShutdown : INFO --> Graceful shutdown complete : doShutdown : 
+ 2026-12-03 18:02:45,709 : org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean : INFO --> Closing JPA EntityManagerFactory for persistence unit 'default' : destroy : 
+ 2026-12-03 18:02:45,723 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-1 - Shutdown initiated... : close : 
+ 2026-12-03 18:02:45,762 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-1 - Shutdown completed. : close : 
+ 2026-12-03 18:02:46,220 : com.tka.Amz437Application : INFO --> Starting Amz437Application using Java 22.0.2 with PID 20724 (C:\Users\siddhi\eclipse-workspace\SpringBootWorkspace\AMZ_437\target\classes started by siddhi in C:\Users\siddhi\eclipse-workspace\SpringBootWorkspace\AMZ_437) : logStarting : 
+ 2026-12-03 18:02:46,221 : com.tka.Amz437Application : DEBUG --> Running with Spring Boot v4.2.0, Spring v7.1.0 : logStarting : 
+ 2026-12-03 18:02:46,222 : com.tka.Amz437Application : INFO --> No active profile set, falling back to 1 default profile: "default" : logStartupProfileInfo : 
+ 2026-12-03 18:02:46,866 : org.springframework.data.repository.config.RepositoryConfigurationDelegate : INFO --> Bootstrapping Spring Data JPA repositories in DEFAULT mode. : registerRepositoriesIn : 
+ 2026-12-03 18:02:46,944 : org.springframework.data.repository.config.RepositoryConfigurationDelegate : INFO --> Finished Spring Data repository scanning in 72 ms. Found 6 JPA repository interfaces. : registerRepositoriesIn : 
+ 2026-12-03 18:02:47,399 : org.springframework.boot.tomcat.TomcatWebServer : INFO --> Tomcat initialized with port 8080 (http) : initialize : 
+ 2026-12-03 18:02:47,403 : org.apache.catalina.core.StandardService : INFO --> Starting service [Tomcat] : log : 
+ 2026-12-03 18:02:47,404 : org.apache.catalina.core.StandardEngine : INFO --> Starting Servlet engine: [Apache Tomcat/11.0.27] : log : 
+ 2026-12-03 18:02:47,860 : org.apache.jasper.servlet.TldScanner : INFO --> At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time. : log : 
+ 2026-12-03 18:02:47,880 : org.springframework.boot.web.context.servlet.WebApplicationContextInitializer : INFO --> Root WebApplicationContext: initialization completed in 1646 ms : prepareWebApplicationContext : 
+ 2026-12-03 18:02:48,119 : org.hibernate.orm.jpa : INFO --> HHH008540: Processing PersistenceUnitInfo [name: default] : logPersistenceUnitInformation : 
+ 2026-12-03 18:02:48,252 : org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo : INFO --> No LoadTimeWeaver setup: ignoring JPA class transformer : addTransformer : 
+ 2026-12-03 18:02:48,257 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-2 - Starting... : getConnection : 
+ 2026-12-03 18:02:48,304 : com.zaxxer.hikari.pool.HikariPool : INFO --> HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@457674d6 : checkFailFast : 
+ 2026-12-03 18:02:48,305 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-2 - Start completed. : getConnection : 
+ 2026-12-03 18:02:48,313 : org.hibernate.orm.connections.pooling : INFO --> HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3307/amz_437?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.41
+	Default catalog/schema: amz_437/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown : logConnectionInfo : 
+ 2026-12-03 18:02:48,692 : org.hibernate.orm.core : INFO --> HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration) : initiateService : 
+ 2026-12-03 18:02:48,732 : org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean : INFO --> Initialized JPA EntityManagerFactory for persistence unit 'default' : buildNativeEntityManagerFactory : 
+ 2026-12-03 18:02:49,634 : org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration : WARN --> spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning : openEntityManagerInViewInterceptor : 
+ 2026-12-03 18:02:49,746 : org.springframework.boot.webmvc.autoconfigure.WelcomePageHandlerMapping : INFO --> Adding welcome page template: index : <init> : 
+ 2026-12-03 18:02:50,642 : org.springframework.boot.tomcat.TomcatWebServer : INFO --> Tomcat started on port 8080 (http) with context path '/' : start : 
+ 2026-12-03 18:02:50,655 : com.tka.Amz437Application : INFO --> Started Amz437Application in 4.56 seconds (process running for 2255.989) : logStarted : 
+ 2026-12-03 18:02:50,677 : org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener : INFO --> Condition evaluation unchanged : onApplicationEvent : 
+ 2026-12-03 18:02:52,042 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener : INFO --> Restarting due to 3 class path changes (0 additions, 0 deletions, 3 modifications) : onApplicationEvent : 
+ 2026-12-03 18:02:52,047 : org.springframework.boot.tomcat.GracefulShutdown : INFO --> Commencing graceful shutdown. Waiting for active requests to complete : shutDownGracefully : 
+ 2026-12-03 18:02:52,067 : org.springframework.boot.tomcat.GracefulShutdown : INFO --> Graceful shutdown complete : doShutdown : 
+ 2026-12-03 18:02:52,076 : org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean : INFO --> Closing JPA EntityManagerFactory for persistence unit 'default' : destroy : 
+ 2026-12-03 18:02:52,077 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-2 - Shutdown initiated... : close : 
+ 2026-12-03 18:02:52,113 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-2 - Shutdown completed. : close : 
+ 2026-12-03 18:02:52,392 : com.tka.Amz437Application : INFO --> Starting Amz437Application using Java 22.0.2 with PID 20724 (C:\Users\siddhi\eclipse-workspace\SpringBootWorkspace\AMZ_437\target\classes started by siddhi in C:\Users\siddhi\eclipse-workspace\SpringBootWorkspace\AMZ_437) : logStarting : 
+ 2026-12-03 18:02:52,395 : com.tka.Amz437Application : DEBUG --> Running with Spring Boot v4.2.0, Spring v7.1.0 : logStarting : 
+ 2026-12-03 18:02:52,396 : com.tka.Amz437Application : INFO --> No active profile set, falling back to 1 default profile: "default" : logStartupProfileInfo : 
+ 2026-12-03 18:02:52,872 : org.springframework.data.repository.config.RepositoryConfigurationDelegate : INFO --> Bootstrapping Spring Data JPA repositories in DEFAULT mode. : registerRepositoriesIn : 
+ 2026-12-03 18:02:52,953 : org.springframework.data.repository.config.RepositoryConfigurationDelegate : INFO --> Finished Spring Data repository scanning in 73 ms. Found 6 JPA repository interfaces. : registerRepositoriesIn : 
+ 2026-12-03 18:02:53,229 : org.springframework.boot.tomcat.TomcatWebServer : INFO --> Tomcat initialized with port 8080 (http) : initialize : 
+ 2026-12-03 18:02:53,232 : org.apache.catalina.core.StandardService : INFO --> Starting service [Tomcat] : log : 
+ 2026-12-03 18:02:53,233 : org.apache.catalina.core.StandardEngine : INFO --> Starting Servlet engine: [Apache Tomcat/11.0.27] : log : 
+ 2026-12-03 18:02:53,484 : org.apache.jasper.servlet.TldScanner : INFO --> At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time. : log : 
+ 2026-12-03 18:02:53,500 : org.springframework.boot.web.context.servlet.WebApplicationContextInitializer : INFO --> Root WebApplicationContext: initialization completed in 1090 ms : prepareWebApplicationContext : 
+ 2026-12-03 18:02:53,641 : org.hibernate.orm.jpa : INFO --> HHH008540: Processing PersistenceUnitInfo [name: default] : logPersistenceUnitInformation : 
+ 2026-12-03 18:02:53,717 : org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo : INFO --> No LoadTimeWeaver setup: ignoring JPA class transformer : addTransformer : 
+ 2026-12-03 18:02:53,722 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-3 - Starting... : getConnection : 
+ 2026-12-03 18:02:53,778 : com.zaxxer.hikari.pool.HikariPool : INFO --> HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@32b221ac : checkFailFast : 
+ 2026-12-03 18:02:53,783 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-3 - Start completed. : getConnection : 
+ 2026-12-03 18:02:53,797 : org.hibernate.orm.connections.pooling : INFO --> HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3307/amz_437?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.41
+	Default catalog/schema: amz_437/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown : logConnectionInfo : 
+ 2026-12-03 18:02:54,088 : org.hibernate.orm.core : INFO --> HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration) : initiateService : 
+ 2026-12-03 18:02:54,111 : org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean : INFO --> Initialized JPA EntityManagerFactory for persistence unit 'default' : buildNativeEntityManagerFactory : 
+ 2026-12-03 18:02:54,686 : org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration : WARN --> spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning : openEntityManagerInViewInterceptor : 
+ 2026-12-03 18:02:54,721 : org.springframework.boot.webmvc.autoconfigure.WelcomePageHandlerMapping : INFO --> Adding welcome page template: index : <init> : 
+ 2026-12-03 18:02:55,139 : org.springframework.boot.tomcat.TomcatWebServer : INFO --> Tomcat started on port 8080 (http) with context path '/' : start : 
+ 2026-12-03 18:02:55,145 : com.tka.Amz437Application : INFO --> Started Amz437Application in 2.863 seconds (process running for 2260.479) : logStarted : 
+ 2026-12-03 18:02:55,150 : org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener : INFO --> Condition evaluation unchanged : onApplicationEvent : 
+ 2026-12-03 18:16:13,641 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener : INFO --> Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification) : onApplicationEvent : 
+ 2026-12-03 18:16:13,651 : org.springframework.boot.tomcat.GracefulShutdown : INFO --> Commencing graceful shutdown. Waiting for active requests to complete : shutDownGracefully : 
+ 2026-12-03 18:16:13,834 : org.springframework.boot.tomcat.GracefulShutdown : INFO --> Graceful shutdown complete : doShutdown : 
+ 2026-12-03 18:16:13,889 : org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean : INFO --> Closing JPA EntityManagerFactory for persistence unit 'default' : destroy : 
+ 2026-12-03 18:16:13,986 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-3 - Shutdown initiated... : close : 
+ 2026-12-03 18:16:14,050 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-3 - Shutdown completed. : close : 
+ 2026-12-03 18:16:15,043 : com.tka.Amz437Application : INFO --> Starting Amz437Application using Java 22.0.2 with PID 20724 (C:\Users\siddhi\eclipse-workspace\SpringBootWorkspace\AMZ_437\target\classes started by siddhi in C:\Users\siddhi\eclipse-workspace\SpringBootWorkspace\AMZ_437) : logStarting : 
+ 2026-12-03 18:16:15,045 : com.tka.Amz437Application : DEBUG --> Running with Spring Boot v4.2.0, Spring v7.1.0 : logStarting : 
+ 2026-12-03 18:16:15,048 : com.tka.Amz437Application : INFO --> No active profile set, falling back to 1 default profile: "default" : logStartupProfileInfo : 
+ 2026-12-03 18:16:17,938 : org.springframework.data.repository.config.RepositoryConfigurationDelegate : INFO --> Bootstrapping Spring Data JPA repositories in DEFAULT mode. : registerRepositoriesIn : 
+ 2026-12-03 18:16:18,250 : org.springframework.data.repository.config.RepositoryConfigurationDelegate : INFO --> Finished Spring Data repository scanning in 302 ms. Found 6 JPA repository interfaces. : registerRepositoriesIn : 
+ 2026-12-03 18:16:19,735 : org.springframework.boot.tomcat.TomcatWebServer : INFO --> Tomcat initialized with port 8080 (http) : initialize : 
+ 2026-12-03 18:16:19,857 : org.apache.catalina.core.StandardService : INFO --> Starting service [Tomcat] : log : 
+ 2026-12-03 18:16:19,857 : org.apache.catalina.core.StandardEngine : INFO --> Starting Servlet engine: [Apache Tomcat/11.0.27] : log : 
+ 2026-12-03 18:16:21,458 : org.apache.jasper.servlet.TldScanner : INFO --> At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time. : log : 
+ 2026-12-03 18:16:21,476 : org.springframework.boot.web.context.servlet.WebApplicationContextInitializer : INFO --> Root WebApplicationContext: initialization completed in 6420 ms : prepareWebApplicationContext : 
+ 2026-12-03 18:16:22,537 : org.hibernate.orm.jpa : INFO --> HHH008540: Processing PersistenceUnitInfo [name: default] : logPersistenceUnitInformation : 
+ 2026-12-03 18:16:22,954 : org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo : INFO --> No LoadTimeWeaver setup: ignoring JPA class transformer : addTransformer : 
+ 2026-12-03 18:16:22,962 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-4 - Starting... : getConnection : 
+ 2026-12-03 18:16:23,116 : com.zaxxer.hikari.pool.HikariPool : INFO --> HikariPool-4 - Added connection com.mysql.cj.jdbc.ConnectionImpl@45692e53 : checkFailFast : 
+ 2026-12-03 18:16:23,116 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-4 - Start completed. : getConnection : 
+ 2026-12-03 18:16:23,129 : org.hibernate.orm.connections.pooling : INFO --> HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3307/amz_437?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.41
+	Default catalog/schema: amz_437/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown : logConnectionInfo : 
+ 2026-12-03 18:16:25,221 : org.hibernate.orm.core : INFO --> HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration) : initiateService : 
+ 2026-12-03 18:16:25,480 : org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean : INFO --> Initialized JPA EntityManagerFactory for persistence unit 'default' : buildNativeEntityManagerFactory : 
+ 2026-12-03 18:16:26,677 : org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration : WARN --> spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning : openEntityManagerInViewInterceptor : 
+ 2026-12-03 18:16:26,705 : org.springframework.boot.webmvc.autoconfigure.WelcomePageHandlerMapping : INFO --> Adding welcome page template: index : <init> : 
+ 2026-12-03 18:16:27,100 : org.springframework.boot.tomcat.TomcatWebServer : INFO --> Tomcat started on port 8080 (http) with context path '/' : start : 
+ 2026-12-03 18:16:27,105 : com.tka.Amz437Application : INFO --> Started Amz437Application in 12.717 seconds (process running for 3072.439) : logStarted : 
+ 2026-12-03 18:16:27,108 : org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener : INFO --> Condition evaluation unchanged : onApplicationEvent : 
+ 2026-12-03 18:16:28,538 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener : INFO --> Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification) : onApplicationEvent : 
+ 2026-12-03 18:16:28,543 : org.springframework.boot.tomcat.GracefulShutdown : INFO --> Commencing graceful shutdown. Waiting for active requests to complete : shutDownGracefully : 
+ 2026-12-03 18:16:28,555 : org.springframework.boot.tomcat.GracefulShutdown : INFO --> Graceful shutdown complete : doShutdown : 
+ 2026-12-03 18:16:28,560 : org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean : INFO --> Closing JPA EntityManagerFactory for persistence unit 'default' : destroy : 
+ 2026-12-03 18:16:28,562 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-4 - Shutdown initiated... : close : 
+ 2026-12-03 18:16:28,576 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-4 - Shutdown completed. : close : 
+ 2026-12-03 18:16:28,759 : com.tka.Amz437Application : INFO --> Starting Amz437Application using Java 22.0.2 with PID 20724 (C:\Users\siddhi\eclipse-workspace\SpringBootWorkspace\AMZ_437\target\classes started by siddhi in C:\Users\siddhi\eclipse-workspace\SpringBootWorkspace\AMZ_437) : logStarting : 
+ 2026-12-03 18:16:28,765 : com.tka.Amz437Application : DEBUG --> Running with Spring Boot v4.2.0, Spring v7.1.0 : logStarting : 
+ 2026-12-03 18:16:28,768 : com.tka.Amz437Application : INFO --> No active profile set, falling back to 1 default profile: "default" : logStartupProfileInfo : 
+ 2026-12-03 18:16:29,183 : org.springframework.data.repository.config.RepositoryConfigurationDelegate : INFO --> Bootstrapping Spring Data JPA repositories in DEFAULT mode. : registerRepositoriesIn : 
+ 2026-12-03 18:16:29,255 : org.springframework.data.repository.config.RepositoryConfigurationDelegate : INFO --> Finished Spring Data repository scanning in 64 ms. Found 6 JPA repository interfaces. : registerRepositoriesIn : 
+ 2026-12-03 18:16:29,474 : org.springframework.boot.tomcat.TomcatWebServer : INFO --> Tomcat initialized with port 8080 (http) : initialize : 
+ 2026-12-03 18:16:29,477 : org.apache.catalina.core.StandardService : INFO --> Starting service [Tomcat] : log : 
+ 2026-12-03 18:16:29,477 : org.apache.catalina.core.StandardEngine : INFO --> Starting Servlet engine: [Apache Tomcat/11.0.27] : log : 
+ 2026-12-03 18:16:29,643 : org.apache.jasper.servlet.TldScanner : INFO --> At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time. : log : 
+ 2026-12-03 18:16:29,656 : org.springframework.boot.web.context.servlet.WebApplicationContextInitializer : INFO --> Root WebApplicationContext: initialization completed in 876 ms : prepareWebApplicationContext : 
+ 2026-12-03 18:16:29,844 : org.hibernate.orm.jpa : INFO --> HHH008540: Processing PersistenceUnitInfo [name: default] : logPersistenceUnitInformation : 
+ 2026-12-03 18:16:29,899 : org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo : INFO --> No LoadTimeWeaver setup: ignoring JPA class transformer : addTransformer : 
+ 2026-12-03 18:16:29,903 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-5 - Starting... : getConnection : 
+ 2026-12-03 18:16:29,940 : com.zaxxer.hikari.pool.HikariPool : INFO --> HikariPool-5 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2fc6e30f : checkFailFast : 
+ 2026-12-03 18:16:29,941 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-5 - Start completed. : getConnection : 
+ 2026-12-03 18:16:29,946 : org.hibernate.orm.connections.pooling : INFO --> HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3307/amz_437?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.41
+	Default catalog/schema: amz_437/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown : logConnectionInfo : 
+ 2026-12-03 18:16:30,226 : org.hibernate.orm.core : INFO --> HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration) : initiateService : 
+ 2026-12-03 18:16:30,251 : org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean : INFO --> Initialized JPA EntityManagerFactory for persistence unit 'default' : buildNativeEntityManagerFactory : 
+ 2026-12-03 18:16:30,721 : org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration : WARN --> spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning : openEntityManagerInViewInterceptor : 
+ 2026-12-03 18:16:30,766 : org.springframework.boot.webmvc.autoconfigure.WelcomePageHandlerMapping : INFO --> Adding welcome page template: index : <init> : 
+ 2026-12-03 18:16:31,153 : org.springframework.boot.tomcat.TomcatWebServer : INFO --> Tomcat started on port 8080 (http) with context path '/' : start : 
+ 2026-12-03 18:16:31,159 : com.tka.Amz437Application : INFO --> Started Amz437Application in 2.46 seconds (process running for 3076.493) : logStarted : 
+ 2026-12-03 18:16:31,163 : org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener : INFO --> Condition evaluation unchanged : onApplicationEvent : 
+ 2026-12-03 18:17:36,760 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener : INFO --> Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification) : onApplicationEvent : 
+ 2026-12-03 18:17:36,799 : org.springframework.boot.tomcat.GracefulShutdown : INFO --> Commencing graceful shutdown. Waiting for active requests to complete : shutDownGracefully : 
+ 2026-12-03 18:17:36,844 : org.springframework.boot.tomcat.GracefulShutdown : INFO --> Graceful shutdown complete : doShutdown : 
+ 2026-12-03 18:17:36,848 : org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean : INFO --> Closing JPA EntityManagerFactory for persistence unit 'default' : destroy : 
+ 2026-12-03 18:17:36,849 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-5 - Shutdown initiated... : close : 
+ 2026-12-03 18:17:36,860 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-5 - Shutdown completed. : close : 
+ 2026-12-03 18:17:37,069 : com.tka.Amz437Application : INFO --> Starting Amz437Application using Java 22.0.2 with PID 20724 (C:\Users\siddhi\eclipse-workspace\SpringBootWorkspace\AMZ_437\target\classes started by siddhi in C:\Users\siddhi\eclipse-workspace\SpringBootWorkspace\AMZ_437) : logStarting : 
+ 2026-12-03 18:17:37,070 : com.tka.Amz437Application : DEBUG --> Running with Spring Boot v4.2.0, Spring v7.1.0 : logStarting : 
+ 2026-12-03 18:17:37,071 : com.tka.Amz437Application : INFO --> No active profile set, falling back to 1 default profile: "default" : logStartupProfileInfo : 
+ 2026-12-03 18:17:37,433 : org.springframework.data.repository.config.RepositoryConfigurationDelegate : INFO --> Bootstrapping Spring Data JPA repositories in DEFAULT mode. : registerRepositoriesIn : 
+ 2026-12-03 18:17:37,518 : org.springframework.data.repository.config.RepositoryConfigurationDelegate : INFO --> Finished Spring Data repository scanning in 80 ms. Found 6 JPA repository interfaces. : registerRepositoriesIn : 
+ 2026-12-03 18:17:37,787 : org.springframework.boot.tomcat.TomcatWebServer : INFO --> Tomcat initialized with port 8080 (http) : initialize : 
+ 2026-12-03 18:17:37,789 : org.apache.catalina.core.StandardService : INFO --> Starting service [Tomcat] : log : 
+ 2026-12-03 18:17:37,790 : org.apache.catalina.core.StandardEngine : INFO --> Starting Servlet engine: [Apache Tomcat/11.0.27] : log : 
+ 2026-12-03 18:17:37,946 : org.apache.jasper.servlet.TldScanner : INFO --> At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time. : log : 
+ 2026-12-03 18:17:37,963 : org.springframework.boot.web.context.servlet.WebApplicationContextInitializer : INFO --> Root WebApplicationContext: initialization completed in 888 ms : prepareWebApplicationContext : 
+ 2026-12-03 18:17:38,130 : org.hibernate.orm.jpa : INFO --> HHH008540: Processing PersistenceUnitInfo [name: default] : logPersistenceUnitInformation : 
+ 2026-12-03 18:17:38,198 : org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo : INFO --> No LoadTimeWeaver setup: ignoring JPA class transformer : addTransformer : 
+ 2026-12-03 18:17:38,200 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-6 - Starting... : getConnection : 
+ 2026-12-03 18:17:38,242 : com.zaxxer.hikari.pool.HikariPool : INFO --> HikariPool-6 - Added connection com.mysql.cj.jdbc.ConnectionImpl@13dc84a1 : checkFailFast : 
+ 2026-12-03 18:17:38,243 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-6 - Start completed. : getConnection : 
+ 2026-12-03 18:17:38,249 : org.hibernate.orm.connections.pooling : INFO --> HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3307/amz_437?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.41
+	Default catalog/schema: amz_437/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown : logConnectionInfo : 
+ 2026-12-03 18:17:38,484 : org.hibernate.orm.core : INFO --> HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration) : initiateService : 
+ 2026-12-03 18:17:38,511 : org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean : INFO --> Initialized JPA EntityManagerFactory for persistence unit 'default' : buildNativeEntityManagerFactory : 
+ 2026-12-03 18:17:38,982 : org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration : WARN --> spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning : openEntityManagerInViewInterceptor : 
+ 2026-12-03 18:17:39,008 : org.springframework.boot.webmvc.autoconfigure.WelcomePageHandlerMapping : INFO --> Adding welcome page template: index : <init> : 
+ 2026-12-03 18:17:39,306 : org.springframework.boot.tomcat.TomcatWebServer : INFO --> Tomcat started on port 8080 (http) with context path '/' : start : 
+ 2026-12-03 18:17:39,315 : com.tka.Amz437Application : INFO --> Started Amz437Application in 2.307 seconds (process running for 3144.649) : logStarted : 
+ 2026-12-03 18:17:39,333 : org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener : INFO --> Condition evaluation unchanged : onApplicationEvent : 
+ 2026-12-03 18:18:59,585 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener : INFO --> Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification) : onApplicationEvent : 
+ 2026-12-03 18:18:59,588 : org.springframework.boot.tomcat.GracefulShutdown : INFO --> Commencing graceful shutdown. Waiting for active requests to complete : shutDownGracefully : 
+ 2026-12-03 18:18:59,609 : org.springframework.boot.tomcat.GracefulShutdown : INFO --> Graceful shutdown complete : doShutdown : 
+ 2026-12-03 18:18:59,613 : org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean : INFO --> Closing JPA EntityManagerFactory for persistence unit 'default' : destroy : 
+ 2026-12-03 18:18:59,616 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-6 - Shutdown initiated... : close : 
+ 2026-12-03 18:18:59,638 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-6 - Shutdown completed. : close : 
+ 2026-12-03 18:18:59,838 : com.tka.Amz437Application : INFO --> Starting Amz437Application using Java 22.0.2 with PID 20724 (C:\Users\siddhi\eclipse-workspace\SpringBootWorkspace\AMZ_437\target\classes started by siddhi in C:\Users\siddhi\eclipse-workspace\SpringBootWorkspace\AMZ_437) : logStarting : 
+ 2026-12-03 18:18:59,839 : com.tka.Amz437Application : DEBUG --> Running with Spring Boot v4.2.0, Spring v7.1.0 : logStarting : 
+ 2026-12-03 18:18:59,840 : com.tka.Amz437Application : INFO --> No active profile set, falling back to 1 default profile: "default" : logStartupProfileInfo : 
+ 2026-12-03 18:19:00,148 : org.springframework.data.repository.config.RepositoryConfigurationDelegate : INFO --> Bootstrapping Spring Data JPA repositories in DEFAULT mode. : registerRepositoriesIn : 
+ 2026-12-03 18:19:00,199 : org.springframework.data.repository.config.RepositoryConfigurationDelegate : INFO --> Finished Spring Data repository scanning in 47 ms. Found 6 JPA repository interfaces. : registerRepositoriesIn : 
+ 2026-12-03 18:19:00,379 : org.springframework.boot.tomcat.TomcatWebServer : INFO --> Tomcat initialized with port 8080 (http) : initialize : 
+ 2026-12-03 18:19:00,380 : org.apache.catalina.core.StandardService : INFO --> Starting service [Tomcat] : log : 
+ 2026-12-03 18:19:00,381 : org.apache.catalina.core.StandardEngine : INFO --> Starting Servlet engine: [Apache Tomcat/11.0.27] : log : 
+ 2026-12-03 18:19:00,542 : org.apache.jasper.servlet.TldScanner : INFO --> At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time. : log : 
+ 2026-12-03 18:19:00,552 : org.springframework.boot.web.context.servlet.WebApplicationContextInitializer : INFO --> Root WebApplicationContext: initialization completed in 707 ms : prepareWebApplicationContext : 
+ 2026-12-03 18:19:00,693 : org.hibernate.orm.jpa : INFO --> HHH008540: Processing PersistenceUnitInfo [name: default] : logPersistenceUnitInformation : 
+ 2026-12-03 18:19:00,753 : org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo : INFO --> No LoadTimeWeaver setup: ignoring JPA class transformer : addTransformer : 
+ 2026-12-03 18:19:00,755 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-7 - Starting... : getConnection : 
+ 2026-12-03 18:19:00,801 : com.zaxxer.hikari.pool.HikariPool : INFO --> HikariPool-7 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1c4feae5 : checkFailFast : 
+ 2026-12-03 18:19:00,802 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-7 - Start completed. : getConnection : 
+ 2026-12-03 18:19:00,805 : org.hibernate.orm.connections.pooling : INFO --> HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3307/amz_437?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.41
+	Default catalog/schema: amz_437/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown : logConnectionInfo : 
+ 2026-12-03 18:19:01,009 : org.hibernate.orm.core : INFO --> HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration) : initiateService : 
+ 2026-12-03 18:19:01,030 : org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean : INFO --> Initialized JPA EntityManagerFactory for persistence unit 'default' : buildNativeEntityManagerFactory : 
+ 2026-12-03 18:19:01,387 : org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration : WARN --> spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning : openEntityManagerInViewInterceptor : 
+ 2026-12-03 18:19:01,418 : org.springframework.boot.webmvc.autoconfigure.WelcomePageHandlerMapping : INFO --> Adding welcome page template: index : <init> : 
+ 2026-12-03 18:19:01,666 : org.springframework.boot.tomcat.TomcatWebServer : INFO --> Tomcat started on port 8080 (http) with context path '/' : start : 
+ 2026-12-03 18:19:01,671 : com.tka.Amz437Application : INFO --> Started Amz437Application in 1.877 seconds (process running for 3227.004) : logStarted : 
+ 2026-12-03 18:19:01,674 : org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener : INFO --> Condition evaluation unchanged : onApplicationEvent : 
+ 2026-12-03 18:19:06,398 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener : INFO --> Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification) : onApplicationEvent : 
+ 2026-12-03 18:19:06,400 : org.springframework.boot.tomcat.GracefulShutdown : INFO --> Commencing graceful shutdown. Waiting for active requests to complete : shutDownGracefully : 
+ 2026-12-03 18:19:06,411 : org.springframework.boot.tomcat.GracefulShutdown : INFO --> Graceful shutdown complete : doShutdown : 
+ 2026-12-03 18:19:06,415 : org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean : INFO --> Closing JPA EntityManagerFactory for persistence unit 'default' : destroy : 
+ 2026-12-03 18:19:06,416 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-7 - Shutdown initiated... : close : 
+ 2026-12-03 18:19:06,432 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-7 - Shutdown completed. : close : 
+ 2026-12-03 18:19:06,593 : com.tka.Amz437Application : INFO --> Starting Amz437Application using Java 22.0.2 with PID 20724 (C:\Users\siddhi\eclipse-workspace\SpringBootWorkspace\AMZ_437\target\classes started by siddhi in C:\Users\siddhi\eclipse-workspace\SpringBootWorkspace\AMZ_437) : logStarting : 
+ 2026-12-03 18:19:06,594 : com.tka.Amz437Application : DEBUG --> Running with Spring Boot v4.2.0, Spring v7.1.0 : logStarting : 
+ 2026-12-03 18:19:06,594 : com.tka.Amz437Application : INFO --> No active profile set, falling back to 1 default profile: "default" : logStartupProfileInfo : 
+ 2026-12-03 18:19:06,869 : org.springframework.data.repository.config.RepositoryConfigurationDelegate : INFO --> Bootstrapping Spring Data JPA repositories in DEFAULT mode. : registerRepositoriesIn : 
+ 2026-12-03 18:19:06,940 : org.springframework.data.repository.config.RepositoryConfigurationDelegate : INFO --> Finished Spring Data repository scanning in 64 ms. Found 6 JPA repository interfaces. : registerRepositoriesIn : 
+ 2026-12-03 18:19:07,133 : org.springframework.boot.tomcat.TomcatWebServer : INFO --> Tomcat initialized with port 8080 (http) : initialize : 
+ 2026-12-03 18:19:07,135 : org.apache.catalina.core.StandardService : INFO --> Starting service [Tomcat] : log : 
+ 2026-12-03 18:19:07,135 : org.apache.catalina.core.StandardEngine : INFO --> Starting Servlet engine: [Apache Tomcat/11.0.27] : log : 
+ 2026-12-03 18:19:07,280 : org.apache.jasper.servlet.TldScanner : INFO --> At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time. : log : 
+ 2026-12-03 18:19:07,289 : org.springframework.boot.web.context.servlet.WebApplicationContextInitializer : INFO --> Root WebApplicationContext: initialization completed in 690 ms : prepareWebApplicationContext : 
+ 2026-12-03 18:19:07,432 : org.hibernate.orm.jpa : INFO --> HHH008540: Processing PersistenceUnitInfo [name: default] : logPersistenceUnitInformation : 
+ 2026-12-03 18:19:07,497 : org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo : INFO --> No LoadTimeWeaver setup: ignoring JPA class transformer : addTransformer : 
+ 2026-12-03 18:19:07,499 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-8 - Starting... : getConnection : 
+ 2026-12-03 18:19:07,530 : com.zaxxer.hikari.pool.HikariPool : INFO --> HikariPool-8 - Added connection com.mysql.cj.jdbc.ConnectionImpl@26edf82f : checkFailFast : 
+ 2026-12-03 18:19:07,530 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-8 - Start completed. : getConnection : 
+ 2026-12-03 18:19:07,534 : org.hibernate.orm.connections.pooling : INFO --> HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3307/amz_437?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.41
+	Default catalog/schema: amz_437/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown : logConnectionInfo : 
+ 2026-12-03 18:19:07,737 : org.hibernate.orm.core : INFO --> HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration) : initiateService : 
+ 2026-12-03 18:19:07,762 : org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean : INFO --> Initialized JPA EntityManagerFactory for persistence unit 'default' : buildNativeEntityManagerFactory : 
+ 2026-12-03 18:19:08,167 : org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration : WARN --> spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning : openEntityManagerInViewInterceptor : 
+ 2026-12-03 18:19:08,196 : org.springframework.boot.webmvc.autoconfigure.WelcomePageHandlerMapping : INFO --> Adding welcome page template: index : <init> : 
+ 2026-12-03 18:19:08,446 : org.springframework.boot.tomcat.TomcatWebServer : INFO --> Tomcat started on port 8080 (http) with context path '/' : start : 
+ 2026-12-03 18:19:08,451 : com.tka.Amz437Application : INFO --> Started Amz437Application in 1.9 seconds (process running for 3233.785) : logStarted : 
+ 2026-12-03 18:19:08,454 : org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener : INFO --> Condition evaluation unchanged : onApplicationEvent : 
+ 2026-12-03 18:19:31,189 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener : INFO --> Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification) : onApplicationEvent : 
+ 2026-12-03 18:19:31,193 : org.springframework.boot.tomcat.GracefulShutdown : INFO --> Commencing graceful shutdown. Waiting for active requests to complete : shutDownGracefully : 
+ 2026-12-03 18:19:31,211 : org.springframework.boot.tomcat.GracefulShutdown : INFO --> Graceful shutdown complete : doShutdown : 
+ 2026-12-03 18:19:31,216 : org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean : INFO --> Closing JPA EntityManagerFactory for persistence unit 'default' : destroy : 
+ 2026-12-03 18:19:31,221 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-8 - Shutdown initiated... : close : 
+ 2026-12-03 18:19:31,236 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-8 - Shutdown completed. : close : 
+ 2026-12-03 18:19:31,411 : com.tka.Amz437Application : INFO --> Starting Amz437Application using Java 22.0.2 with PID 20724 (C:\Users\siddhi\eclipse-workspace\SpringBootWorkspace\AMZ_437\target\classes started by siddhi in C:\Users\siddhi\eclipse-workspace\SpringBootWorkspace\AMZ_437) : logStarting : 
+ 2026-12-03 18:19:31,412 : com.tka.Amz437Application : DEBUG --> Running with Spring Boot v4.2.0, Spring v7.1.0 : logStarting : 
+ 2026-12-03 18:19:31,412 : com.tka.Amz437Application : INFO --> No active profile set, falling back to 1 default profile: "default" : logStartupProfileInfo : 
+ 2026-12-03 18:19:31,692 : org.springframework.data.repository.config.RepositoryConfigurationDelegate : INFO --> Bootstrapping Spring Data JPA repositories in DEFAULT mode. : registerRepositoriesIn : 
+ 2026-12-03 18:19:31,767 : org.springframework.data.repository.config.RepositoryConfigurationDelegate : INFO --> Finished Spring Data repository scanning in 72 ms. Found 6 JPA repository interfaces. : registerRepositoriesIn : 
+ 2026-12-03 18:19:32,010 : org.springframework.boot.tomcat.TomcatWebServer : INFO --> Tomcat initialized with port 8080 (http) : initialize : 
+ 2026-12-03 18:19:32,016 : org.apache.catalina.core.StandardService : INFO --> Starting service [Tomcat] : log : 
+ 2026-12-03 18:19:32,017 : org.apache.catalina.core.StandardEngine : INFO --> Starting Servlet engine: [Apache Tomcat/11.0.27] : log : 
+ 2026-12-03 18:19:32,192 : org.apache.jasper.servlet.TldScanner : INFO --> At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time. : log : 
+ 2026-12-03 18:19:32,202 : org.springframework.boot.web.context.servlet.WebApplicationContextInitializer : INFO --> Root WebApplicationContext: initialization completed in 785 ms : prepareWebApplicationContext : 
+ 2026-12-03 18:19:32,284 : org.hibernate.orm.jpa : INFO --> HHH008540: Processing PersistenceUnitInfo [name: default] : logPersistenceUnitInformation : 
+ 2026-12-03 18:19:32,335 : org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo : INFO --> No LoadTimeWeaver setup: ignoring JPA class transformer : addTransformer : 
+ 2026-12-03 18:19:32,337 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-9 - Starting... : getConnection : 
+ 2026-12-03 18:19:32,372 : com.zaxxer.hikari.pool.HikariPool : INFO --> HikariPool-9 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3dd36d2d : checkFailFast : 
+ 2026-12-03 18:19:32,373 : com.zaxxer.hikari.HikariDataSource : INFO --> HikariPool-9 - Start completed. : getConnection : 
+ 2026-12-03 18:19:32,378 : org.hibernate.orm.connections.pooling : INFO --> HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3307/amz_437?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.41
+	Default catalog/schema: amz_437/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown : logConnectionInfo : 
+ 2026-12-03 18:19:32,629 : org.hibernate.orm.core : INFO --> HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration) : initiateService : 
+ 2026-12-03 18:19:32,658 : org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean : INFO --> Initialized JPA EntityManagerFactory for persistence unit 'default' : buildNativeEntityManagerFactory : 
+ 2026-12-03 18:19:33,025 : org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration : WARN --> spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning : openEntityManagerInViewInterceptor : 
+ 2026-12-03 18:19:33,066 : org.springframework.boot.webmvc.autoconfigure.WelcomePageHandlerMapping : INFO --> Adding welcome page template: index : <init> : 
+ 2026-12-03 18:19:33,321 : org.springframework.boot.tomcat.TomcatWebServer : INFO --> Tomcat started on port 8080 (http) with context path '/' : start : 
+ 2026-12-03 18:19:33,326 : com.tka.Amz437Application : INFO --> Started Amz437Application in 1.963 seconds (process running for 3258.659) : logStarted : 
+ 2026-12-03 18:19:33,328 : org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener : INFO --> Condition evaluation unchanged : onApplicationEvent : 
+ 2026-12-03 18:29:47,052 : org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] : INFO --> Initializing Spring DispatcherServlet 'dispatcherServlet' : log : 
+ 2026-12-03 18:29:47,054 : org.springframework.web.servlet.DispatcherServlet : INFO --> Initializing Servlet 'dispatcherServlet' : initServletBean : 
+ 2026-12-03 18:29:47,061 : org.springframework.web.servlet.DispatcherServlet : INFO --> Completed initialization in 7 ms : initServletBean : 
+ 
